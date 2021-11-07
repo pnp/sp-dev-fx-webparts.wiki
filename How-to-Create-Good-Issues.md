@@ -25,11 +25,13 @@ There's a balance: don't be too wordy, but provide enough detail so someone can 
 - use short titles that don't explain the issue
 - use the title field to post the error
 
-## Fill out all sections (and remove guidance)
+## Fill out all sections
 
-New issues start with a template of sections. These sections are there for a reason... you need to fill them out. Each one contains some guidance in a blockquote on how to use it.
+Our issue templates use fillable "forms" with clearly-indicated mandatory fields in each section.
 
-If you ignore the sections, it will delay someone addressing your post in the best situation. In the worst situation, there's a good chance we'll tag the issue with the **[type:incomplete-issue](Repo-IssueList-Labels#type-incomplete-issue)** label and ask you to provide additional detail before someone can move forward on it.
+These sections are there for a reason... you need to fill them out. Each one contains some guidance in a blockquote on how to use it.
+
+If you ignore the sections -- or don't fill them with the appropriate information -- it will delay someone addressing your post in the best situation. In the worst situation, there's a good chance we'll tag the issue with the **[type:incomplete-issue](Repo-IssueList-Labels#type-incomplete-issue)** label and ask you to provide additional detail before someone can move forward on it.
 
 These sections aren't there to make it hard to create issues. They are there to help you provide enough information for your issue so someone can efficiently address it.
 
@@ -43,6 +45,20 @@ These sections aren't there to make it hard to create issues. They are there to 
 
 - ignore the sections and post your issue at will
 - leave the "helper" text - it serves no use in the issue other than helping you create a good issue
+
+## @Mention authors
+
+Most issue types will ask you to @mention the author(s). Don't skip this step! 
+
+When you create an issue, the original authors of the sample don't just happen to know that you created an issue. There's no automated way to notify them unless you @mention them.
+ 
+And simply listing their name doesn't work either; you need to enter their GitHub username, preceded by "@".
+
+For example, if you're creating an issue for a web part authored by **Hugo Bernier**, entering `Hugo Bernier` won't help you; you need to enter `@hugoabernier` to make sure that he gets notified about the issue.
+
+You can find the authors for a sample by looking at that sample's `README.md`, in the **Solution** section under **Authors**.
+
+Also: make sure that you don't just look at the sample's GitHub history; the repository's maintainers are often the last people to modify the sample's files, but they're not the _authors_. If you don't provide the right authors, we'll tag the issue with the **[status:wrong-author](Repo-IssueList-Labels#status-wrong-author)** label and ask you to provide the correct authors before we can help you further.
 
 ## Include context
 
@@ -67,7 +83,7 @@ Refer to the following GitHub help docs for details on formatting your issues:
 
 ## Use code formatting (inline & blocks)
 
-When including code in your issue, please use GitHub's code formatting syntax. Formatted code makes it not only easier to read but helps the person looking at your issue help you quicker.
+When including code in your issue, please use GitHub's code formatting syntax. Formatted code makes it not only easier to read but helps the person looking at your issue to help you quicker.
 
 There are two types of code formatting: inline code & block code. GitHub's help docs have some information on these ([Creating and Highlighting Code Blocks](https://help.github.com/en/github/writing-on-github/creating-and-highlighting-code-blocks)).
 

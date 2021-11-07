@@ -58,7 +58,7 @@ For example, if you're creating an issue for a web part authored by **Hugo Berni
 
 You can find the authors for a sample by looking at that sample's `README.md`, in the **Solution** section under **Authors**.
 
-Also: make sure that you don't just look at the sample's GitHub history; the repository's maintainers are often the last people to modify the sample's files, but they're not the _authors_. If you don't provide the right authors, we'll tag the issue with the **[status:wrong-author](issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Astatus%3Awrong-author)** label and ask you to provide the correct authors before we can help you further.
+Also: make sure that you don't just look at the sample's GitHub history; the repository's maintainers are often the last people to modify the sample's files, but they're not the _authors_. If you don't provide the right authors, we'll tag the issue with the **[status:wrong-author](https://github.com/pnp/sp-dev-fx-webparts/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Astatus%3Awrong-author)** label and ask you to provide the correct authors before we can help you further.
 
 ## Include context
 

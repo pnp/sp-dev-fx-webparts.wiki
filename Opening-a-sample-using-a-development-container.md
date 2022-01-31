@@ -31,3 +31,14 @@ Before you can open your first dev container, you'll need to install the pre-req
 2. Install [Visual Studio Code](https://code.visualstudio.com/) or [Visual Studio Code Insiders](https://code.visualstudio.com/insiders/).
 
 3. Install the [Remote Development extension pack](https://aka.ms/vscode-remote/download/extension).
+
+## Opening a sample
+
+To open a sample which is container-enabled, use the following steps:
+1. Open the solution from the root folder of the solution (the folder containing the `package.json`) using Visual Studio Code
+1. If the **Remote Containers** extension is installed, you will be prompted to **Reopen in Container**. If you do not automatically get prompted, use the command palette (<kbd>F1</kbd>) and select **Remote Containers: Reopen in Container**
+1. Visual Studio Code will re-open, but the solution name should be appended with **[Dev Container:**, followed with the name of the dev container require for your solution's SPFx version.
+1. The container will pre-install all the required solution dependencies automatically (aka `npm install`). It will also generate a development certificate to enable using `gulp serve` to debug the solution. For more information on how to debug a solution running within a container, see [Debugging with containers](#debugging-with-containers)
+
+## Debugging with containers
+> More information to come

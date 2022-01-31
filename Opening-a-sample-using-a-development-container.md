@@ -5,3 +5,29 @@ The **Visual Studio Code Remote - Containers** extension lets you use a [Docker 
 Workspace files are mounted from the local file system or copied or cloned into the container. Extensions are installed and run inside the container, where they have full access to the tools, platform, and file system. This means that you can seamlessly switch your entire SPFx development environment just by connecting to a different container.
 
 Follow these instructions to configure and run samples using dev containers.
+
+## Pre-requisites
+
+Before you can open your first dev container, you'll need to install the pre-requisites on your workstation. To do so, follow these steps:
+
+1. Install and configure [Docker](https://www.docker.com/get-started) for your operating system.
+
+    **Windows / macOS**:
+
+    1. Install [Docker Desktop for Windows/Mac](https://www.docker.com/products/docker-desktop).
+
+    2. If you are using WSL 2 on Windows, to ensure the [WSL 2 back-end](https://aka.ms/vscode-remote/containers/docker-wsl2) is enabled: Right-click on the Docker taskbar item and select **Settings**. Check **Use the WSL 2 based engine** and verify your distribution is enabled under **Resources > WSL Integration**.
+
+    3. When not using the WSL 2 back-end, right-click on the Docker task bar item, select **Settings** and update **Resources > File Sharing** with any locations your source code is kept. See [tips and tricks](/docs/remote/troubleshooting.md#container-tips) for troubleshooting.
+
+    **Linux**:
+
+    1. Follow the [official install instructions for Docker CE/EE for your distribution](https://docs.docker.com/install/#supported-platforms). If you are using Docker Compose, follow the [Docker Compose directions](https://docs.docker.com/compose/install/) as well.
+
+    2. Add your user to the `docker` group by using a terminal to run: `sudo usermod -aG docker $USER`
+
+    3. Sign out and back in again so your changes take effect.
+
+2. Install [Visual Studio Code](https://code.visualstudio.com/) or [Visual Studio Code Insiders](https://code.visualstudio.com/insiders/).
+
+3. Install the [Remote Development extension pack](https://aka.ms/vscode-remote/download/extension).

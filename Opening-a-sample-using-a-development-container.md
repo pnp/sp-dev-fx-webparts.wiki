@@ -90,6 +90,7 @@ To install the certificates on your local workstation, follow these instructions
 > **Note:** These instructions are only necessary the first time you open a remote container based on a new image. It is possible that the certificates for one container will be valid for another container built on the same image. When in doubt, repeat these steps with new container images if necessary.
 
 The `.cer` and `.pem` files will automatically be added to the root of the solution. They may appear *greyed out* in VS Code's file explorer because they are automatically flagged to not be stored in GitHub.
+
 ![The generated pem and cer files](https://user-images.githubusercontent.com/13972467/158029118-4d2e78cc-0477-4b0f-996d-b4a7187ff397.png)
 
 1. Using VS Code within the remote container, select the `spfx-dev-cert.cer` file and download the file using **Download...** in the context menu.

@@ -1,3 +1,5 @@
+# Welcome to the SharePoint Framework Web Part Samples repository
+
 This repository contains community samples that demonstrate different usage patterns for the SharePoint Framework client-side web parts.
 
 Here are some articles to get you started:

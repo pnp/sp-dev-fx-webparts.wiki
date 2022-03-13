@@ -73,6 +73,8 @@ You can find the authors for a sample by looking at that sample's `README.md`, i
 
 > **NOTE:** Make sure that you don't just look at the sample's GitHub history; the repository's maintainers are often the last people to modify the sample's files, but they're not the _authors_. If you don't provide the right authors, we'll tag the issue with the **[status:wrong-author](https://github.com/pnp/sp-dev-fx-webparts/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Astatus%3Awrong-author)** label and ask you to provide the correct authors before we can help you further.
 
+There as so many notifications from GitHub that it can be impossible for authors to realize that an issue relates to their sample unless they are @mentionned. Out of respect to other members of the community and to keep the list of issues easy to manage, we automatically close issues that do not properly @mention authors, because such issues are most likely to remain unresolved until they are closed due to lack of activivities.
+
 ## Include context
 
 Building off the section [Fill out all sections (and remove guidance)](#fill-out-all-sections-and-remove-guidance), please provide as much context about your issue as possible. We'll almost always ask for context when you submit an issue that's an error or bug report.

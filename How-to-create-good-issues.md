@@ -1,12 +1,5 @@
 *Put quite simply: the easier it is to read & understand your issue, the easier it is to help or address the issue. This page will guide you to create a good issue that the community will want to engage with you on!*
 
-- [Create a good title](#create-a-good-title)
-- [Fill out all sections (and remove guidance)](#fill-out-all-sections-and-remove-guidance)
-- [Include context](#include-context)
-- [Use markdown formatting](#use-markdown-formatting)
-- [Use code formatting (inline & blocks)](#use-code-formatting-inline--blocks)
-- [Referencing additional materials](#referencing-additional-materials)
-
 ## Review previous issues before creating a new one
 
 Every issue is unique, but it doesn't mean that it hasn't been experienced by someone else before you.

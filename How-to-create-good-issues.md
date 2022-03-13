@@ -7,6 +7,16 @@
 - [Use code formatting (inline & blocks)](#use-code-formatting-inline--blocks)
 - [Referencing additional materials](#referencing-additional-materials)
 
+## Fastest way to get started: Create issue from sample's README.md
+
+We know it can be frustrating to create issues. It is also frustrating for people who are trying to help you when there isn't information to be able to do anything.
+
+The easiest way to create an issue is to use one of the links in the **Help** section, which is located at the bottom of every sample `README.md`.
+
+![Screen shot of the help section](https://user-images.githubusercontent.com/13972467/158072636-16a0d8db-c87d-4b0b-aacb-9e852125f68f.png)
+
+Doing so will automatically provide the start of the title, the @mention the authors, and tag the issue with the appropriate label.
+
 ## Create a good title
 
 The title of an issue is one of two things people will see when they are scanning the list of issues. The other (labels) are [covered on this page](Repo-IssueList-Labels). Titles are also the only things that appear when the issue is referenced in another issue or in a pull request.
@@ -17,6 +27,7 @@ There's a balance: don't be too wordy, but provide enough detail so someone can 
 
 ### Do...
 
+- start with the name of the sample
 - ensure the title is descriptive of the title
 - be concise with the title
 
@@ -56,6 +67,8 @@ And simply listing their name doesn't work either; you need to enter their GitHu
 
 For example, if you're creating an issue for a web part authored by **Hugo Bernier**, entering `Hugo Bernier` won't help you; you need to enter `@hugoabernier` to make sure that he gets notified about the issue.
 
+> Please note that Hugo Bernier helps manage the repository. Do not @mention him unless he is one of the authors -- listed under **Authors**.
+
 You can find the authors for a sample by looking at that sample's `README.md`, in the **Solution** section under **Authors**.
 
 > **NOTE:** Make sure that you don't just look at the sample's GitHub history; the repository's maintainers are often the last people to modify the sample's files, but they're not the _authors_. If you don't provide the right authors, we'll tag the issue with the **[status:wrong-author](https://github.com/pnp/sp-dev-fx-webparts/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Astatus%3Awrong-author)** label and ask you to provide the correct authors before we can help you further.
@@ -70,6 +83,12 @@ Bug reports & generic issues have a section for **Environment details**... pleas
 - **Framework**: *e.g. .NET Framework v3.x, .NET Core v3.x, Node.js v6/v8/v10/v12*
 - **Browser(s)**: *e.g. Chrome v79, Safari v22, FireFox v31, IE v11, Edge, Chromium Edge v79*
 - **Tooling**: *e.g. VS Code, SPFx v1.10.0, Visual Studio 2019*
+
+## SPFx doctor
+
+The bug template requires you to paste the `json` results of a recent `spfx doctor` to help eliminate issues related to incompatibilities. If you don't know how to do so, follow [these steps](https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#run-spfx-doctor)
+
+Keep in mind that the purpose of this repository is to help SPFx developers learn and share code patterns. We ask that everyone creating issues apply a modicum of efforts to investigate the issues and learn from the issues.
 
 ## Use markdown formatting
 

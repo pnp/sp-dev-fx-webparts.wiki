@@ -7,6 +7,16 @@
 - [Use code formatting (inline & blocks)](#use-code-formatting-inline--blocks)
 - [Referencing additional materials](#referencing-additional-materials)
 
+## Review previous issues before creating a new one
+
+Every issue is unique, but it doesn't mean that it hasn't been experienced by someone else before you.
+
+We've tried to make it easy for anyone to look for previous issues related to a sample by adding a link in the **Help** section, which is located at the bottom of every sample `README.md`.
+
+![Automatically find issues and conversations](https://user-images.githubusercontent.com/13972467/158073346-e207511b-f7e0-4d28-9b45-3814a46aa6b5.png)
+
+Please take a look at prior issues; you may be able to provide additional information that will help resolve your issue. Who knows, you may not even need to open a new issue!
+
 ## Fastest way to get started: Create issue from sample's README.md
 
 We know it can be frustrating to create issues. It is also frustrating for people who are trying to help you when there isn't information to be able to do anything.

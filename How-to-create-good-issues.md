@@ -11,17 +11,19 @@
 
 Every issue is unique, but it doesn't mean that it hasn't been experienced by someone else before you.
 
-We've tried to make it easy for anyone to look for previous issues related to a sample by adding a link in the **Help** section, which is located at the bottom of every sample `README.md`.
+We've tried to make it easy for anyone to look for previous issues related to a sample by adding a link in the **Help** section, which is located at the bottom of every sample `README.md`. Follow the link called **issues related to this sample**.
 
 ![Automatically find issues and conversations](https://user-images.githubusercontent.com/13972467/158073346-e207511b-f7e0-4d28-9b45-3814a46aa6b5.png)
 
 Please take a look at prior issues; you may be able to provide additional information that will help resolve your issue. Who knows, you may not even need to open a new issue!
 
+Note that you can also follow the link titled **discussions related to this sample** to see if there are any ongoing discussions that may help you resolve your issue.
+
 ## Fastest way to get started: Create issue from sample's README.md
 
 We know it can be frustrating to create issues. It is also frustrating for people who are trying to help you when there isn't information to be able to do anything.
 
-The easiest way to create an issue is to use one of the links in the **Help** section, which is located at the bottom of every sample `README.md`.
+The easiest way to create an issue is to use one of the links in the **Help** section, which is located at the bottom of every sample `README.md`. Follow the link called **create a new issue**.
 
 ![Screen shot of the help section](https://user-images.githubusercontent.com/13972467/158072636-16a0d8db-c87d-4b0b-aacb-9e852125f68f.png)
 

@@ -4,6 +4,15 @@ This article should help you resolve the majority of issues, starting with the m
 
 Once you have performed the steps in this article, you can proceed with creating an issue -- but make sure to read [how to create good issues](How-to-create-good-issues) first, because the people who support these samples are all volunteers, and we certainly want to be respectful of their time, *don't we*?
 
+```mermaid
+sequenceDiagram
+  A->> B: Query
+  B->> C: Forward query
+  Note right of C: Thinking...
+  C->> B: Response
+  B->> A: Forward response
+```
+
 ## Sample won't build
 
 ![Symptoms: Won't build](https://img.shields.io/badge/Symptoms-Won%27t%20build-critical?style=for-the-badge&logo=nodedotjs)

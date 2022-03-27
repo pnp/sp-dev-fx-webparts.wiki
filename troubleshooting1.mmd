@@ -1,0 +1,17 @@
+graph TD
+    A([Get web part sample code])
+    A -->|Open repo/unzip folder| B(npm install)
+    B --> C{npm install errors?}
+    C -->|Yes| D["Diagnose npm install issues #128279;"]
+    C -->|No| E(gulp build)
+    E --> F{Does in build?}
+    F -->|Yes| G[gulp serve]
+    G --> I{Does it gulp serve?}
+    F -->|No| H["Diagnose gulp build issues #128279;"]
+    G -->|No| K["Diagnose gulp serve issues #128279;"]
+    I -->|Yes| J["Diagnose web part execution issues #128279;"]
+    click D "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#diagnose-npm-install-issues"
+    click H "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#diagnose-gulp-build-issues"
+    click J "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#diagnose-web-part-execution-issues"
+    click K "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#diagnose-gulp-serve-issues"
+    style A fill:#2da44e,color:#fff,stroke:#1b1f2426

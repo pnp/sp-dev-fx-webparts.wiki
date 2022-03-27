@@ -4,27 +4,9 @@ This article should help you resolve the majority of issues, starting with the m
 
 Once you have performed the steps in this article, you can proceed with creating an issue -- but make sure to read [how to create good issues](How-to-create-good-issues) first, because the people who support these samples are all volunteers, and we certainly want to be respectful of their time, *don't we*?
 
-Items with a :link: are interactive and will take you to the associated resource.
+Items marked with a :link: can be found in the [useful links](#useful-links) section.
 
-```mermaid
-graph TD
-    A([Get web part sample code])
-    A -->|Open repo/unzip folder| B(npm install)
-    B --> C{npm install errors?}
-    C -->|Yes| D["Diagnose npm install issues #128279;"]
-    C -->|No| E(gulp build)
-    E --> F{Does in build?}
-    F -->|Yes| G[gulp serve]
-    G --> I{Does it gulp serve?}
-    F -->|No| H["Diagnose gulp build issues #128279;"]
-    G -->|No| K["Diagnose gulp serve issues #128279;"]
-    I -->|Yes| J["Diagnose web part execution issues #128279;"]
-    click D "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#diagnose-npm-install-issues"
-    click H "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#diagnose-gulp-build-issues"
-    click J "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#diagnose-web-part-execution-issues"
-    click K "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#diagnose-gulp-serve-issues"
-    style A fill:#2da44e,color:#fff,stroke:#1b1f2426
-```
+![Troubleshooting](./assets/troubleshooting1.svg)
 
 ## Diagnose `npm install` issues
 

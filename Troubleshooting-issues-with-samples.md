@@ -43,9 +43,10 @@ graph TD
     E --> |No| K[Run spfx doctor]
     K --> J{Any reported issues?} --> |Yes| L[Fix compatibility issues] --> |Retry|A
     K --> |No| M{Did you change <br/> versions of nodejs<br/> after downloading sample?} --> |Yes| N[Run npm rebuild node-sass] --> |Retry|A
-    M --> |No| O([Open a ticket from sample's README])
+    M --> |No| O([Before you open a new issue])
     click K "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#run-spfx-doctor"
     click D "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#change-directory-to-root-of-project"
+    click O "https://github.com/pnp/sp-dev-fx-webparts/wiki/Before-you-open-an-issue"
     style K fill:#f9f,stroke:#333,stroke-width:4px
     style D fill:#f9f,stroke:#333,stroke-width:4px
     style A fill:#2da44e,color:#fff,stroke:#1b1f2426

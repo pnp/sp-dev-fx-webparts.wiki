@@ -24,23 +24,6 @@ graph TD
 
 ## Diagnose `npm install` issues
 
-```mermaid
-graph TD
-    A[Get web part sample code] 
-    A -->|Open repo/unzip folder| B(npm install)
-    B --> C{Any errors?}
-    C -->|Yes| D{In same folder as package.json?}
-    C -->|No| E(gulp build)
-    E --> F{Does in build?}
-    D -->|No| G(Change directory) --> |Retry|B
-    D -->|Yes| H{Path too long?}
-    H -->|Yes| I(Change directory) --> |Retry|B
-    H -->|No| J(Run spfx doctor)
-    click J "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#run-spfx-doctor"
-    J --> K{Compatibilty issues?} -->|Yes| L(Fix Compatibilty issues) -->|Retry|B
-    J -->|No| M(Open an issue)
-```
-
 Please note that warnings will rarely prevent the solution from working; We only worry about errors.
 
 ### `npm WARN saveError ENOENT: no such file or directory`

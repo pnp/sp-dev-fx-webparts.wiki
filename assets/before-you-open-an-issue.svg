@@ -241,7 +241,7 @@
         <rect rx="0" ry="0" x="-138.556" y="-22" width="277.113" height="44" class="label-container"/>
         <foreignObject width="257.113" height="24" transform="translate(-128.556 -12)" class="label">
           <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;white-space:nowrap">
-            Read sample&apos;s <code style="font-family:ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace;padding: .2em .4em;margin: 0;font-size: 85%;background-color: var(--color-neutral-muted);border-radius: 6px;">README.md</code> carefully
+            Read sample&apos;s <code style="font-family:ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace;padding: .2em .4em;margin: 0;font-size: 85%;background-color: #eff1f3;border-radius: 6px;">README.md</code> carefully
           </div>
         </foreignObject>
       </g>

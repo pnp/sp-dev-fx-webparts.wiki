@@ -25,7 +25,6 @@
     mermaidAPI.initialize({
         startOnLoad: false,
         theme: 'forest',
-        securityLevel: 'loose'
     });
 
     function addGlobalStyle(css) {

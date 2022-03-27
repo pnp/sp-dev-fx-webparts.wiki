@@ -1,4 +1,4 @@
-<svg id="mermaid-1648359318735" width="856.137" xmlns="http://www.w3.org/2000/svg" height="941.731">
+<svg id="mermaid-1648359318735" width="856.137" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="941.731">
   <style>
     #mermaid-1648359318735 .label{font-family:&apos;trebuchet ms&apos;,verdana,arial;font-family:var(--mermaid-font-family);color:#333}#mermaid-1648359318735 .node path,#mermaid-1648359318735 .node polygon,#mermaid-1648359318735 .node rect{fill:#ececff;stroke:#9370db;stroke-width:1px}#mermaid-1648359318735 .node .label{text-align:center}#mermaid-1648359318735 .node.clickable,#mermaid-1648359318735 g.clickable{cursor:pointer}#mermaid-1648359318735 .arrowheadPath{fill:#333}#mermaid-1648359318735 .edgePath .path{stroke:#333;stroke-width:1.5px}#mermaid-1648359318735 .edgeLabel{background-color:#e8e8e8;text-align:center}#mermaid-1648359318735 .edgeLabel rect{opacity:.5}:root{--mermaid-font-family:&apos;&quot;trebuchet ms&quot;, verdana, arial&apos;;--mermaid-font-family:&quot;Comic Sans MS&quot;, &quot;Comic Sans&quot;, cursive;--mermaid-font-family:&quot;trebuchet ms&quot;, verdana, arial}#mermaid-1648359318735{color:#24292f;font:16px/24px &quot;trebuchet ms&quot;,verdana,arial}
   </style>
@@ -208,12 +208,11 @@
         </foreignObject>
       </g>
       <g class="node clickable" id="C" transform="translate(214.025 535.731)" style="opacity:1">
-        <a class="clickable">
+        <a class="clickable" xlink:href="https://github.com/SharePoint/sp-dev-docs/issues/new">
           <rect rx="0" ry="0" x="-206.025" y="-22" width="412.05" height="44" class="label-container"/>
           <foreignObject width="392.05" height="24" transform="translate(-196.025 -12)" class="label">
             <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;white-space:nowrap">
-              Try SharePoint Developer
-                                        Documentation 🔗
+              Try SharePoint Developer Documentation 🔗
             </div>
           </foreignObject>
         </a>

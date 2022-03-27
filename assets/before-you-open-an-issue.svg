@@ -208,7 +208,7 @@
         </foreignObject>
       </g>
       <g class="node clickable" id="C" transform="translate(214.025 535.731)" style="opacity:1">
-        <a class="clickable" xlink:href="https://github.com/SharePoint/sp-dev-docs/issues/new">
+        <a class="clickable" xlink:href="https://github.com/SharePoint/sp-dev-docs/issues/new" href="https://github.com/SharePoint/sp-dev-docs/issues/new">
           <rect rx="0" ry="0" x="-206.025" y="-22" width="412.05" height="44" class="label-container"/>
           <foreignObject width="392.05" height="24" transform="translate(-196.025 -12)" class="label">
             <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;white-space:nowrap">

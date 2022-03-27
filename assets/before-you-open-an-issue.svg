@@ -222,8 +222,7 @@
           <rect rx="0" ry="0" x="-165.881" y="-22" width="331.763" height="44" class="label-container"/>
           <foreignObject width="311.763" height="24" transform="translate(-155.881 -12)" class="label">
             <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;white-space:nowrap">
-              Try SharePoint StackExchange
-                                        🔗
+              Try SharePoint StackExchange 🔗
             </div>
           </foreignObject>
         </a>
@@ -233,8 +232,7 @@
           <rect rx="0" ry="0" x="-167.219" y="-22" width="334.438" height="44" class="label-container"/>
           <foreignObject width="314.438" height="24" transform="translate(-157.219 -12)" class="label">
             <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;white-space:nowrap">
-              Try Microsoft Tech Community
-                                        🔗
+              Try Microsoft Tech Community 🔗
             </div>
           </foreignObject>
         </a>
@@ -243,8 +241,7 @@
         <rect rx="0" ry="0" x="-138.556" y="-22" width="277.113" height="44" class="label-container"/>
         <foreignObject width="257.113" height="24" transform="translate(-128.556 -12)" class="label">
           <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;white-space:nowrap">
-            Read sample&apos;s README.md
-                                    carefully
+            Read sample&apos;s README.md carefully
           </div>
         </foreignObject>
       </g>
@@ -253,8 +250,7 @@
           <rect rx="0" ry="0" x="-169.044" y="-22" width="338.087" height="44" class="label-container"/>
           <foreignObject width="318.087" height="24" transform="translate(-159.044 -12)" class="label">
             <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;white-space:nowrap">
-              Try troubleshooting issues
-                                        first 🔗
+              Try troubleshooting issues first 🔗
             </div>
           </foreignObject>
         </a>
@@ -263,8 +259,7 @@
         <rect rx="0" ry="0" x="-145.637" y="-22" width="291.275" height="44" class="label-container"/>
         <foreignObject width="271.275" height="24" transform="translate(-135.637 -12)" class="label">
           <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;white-space:nowrap">
-            Look for other issues with this
-                                    sample
+            Look for other issues with this sample
           </div>
         </foreignObject>
       </g>
@@ -272,8 +267,7 @@
         <rect rx="0" ry="0" x="-146.875" y="-22" width="293.75" height="44" class="label-container"/>
         <foreignObject width="273.75" height="24" transform="translate(-136.875 -12)" class="label">
           <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;white-space:nowrap">
-            Look for discussions about this
-                                    sample
+            Look for discussions about this sample
           </div>
         </foreignObject>
       </g>
@@ -282,8 +276,7 @@
           <rect rx="0" ry="0" x="-171.794" y="-22" width="343.587" height="44" class="label-container"/>
           <foreignObject width="323.587" height="24" transform="translate(-161.794 -12)" class="label">
             <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;white-space:nowrap">
-              Read how to create good
-                                        issues 🔗
+              Read how to create good issues 🔗
             </div>
           </foreignObject>
         </a>
@@ -292,8 +285,7 @@
         <rect rx="0" ry="0" x="-209.044" y="-22" width="418.087" height="44" class="label-container"/>
         <foreignObject width="398.087" height="24" transform="translate(-199.044 -12)" class="label">
           <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;white-space:nowrap">
-            Ok, fine, create an issue from
-                                    the sample&apos;s README.md
+            Ok, fine, create an issue from the sample&apos;s README.md
           </div>
         </foreignObject>
       </g>

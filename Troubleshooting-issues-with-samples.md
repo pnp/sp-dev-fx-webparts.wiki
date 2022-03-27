@@ -8,6 +8,21 @@ Once you have performed the steps in this article, you can proceed with creating
 graph TD
     A[Get web part sample code] 
     A -->|Open repo/unzip folder| B(npm install)
+    B --> C{npm install errors?}
+    C -->|Yes| D[Diagnose npm install issues]
+    C -->|No| E(gulp build)
+    E --> F{Does in build?}
+    F
+
+
+```
+
+## Diagnose `npm install` issues
+
+```mermaid
+graph TD
+    A[Get web part sample code] 
+    A -->|Open repo/unzip folder| B(npm install)
     B --> C{Any errors?}
     C -->|Yes| D{In same folder as package.json?}
     C -->|No| E(gulp build)
@@ -21,8 +36,6 @@ graph TD
     J -->|No| M(Open an issue)
 
 ```
-
-## `npm install` stops with errors
 
 Please note that warnings will rarely prevent the solution from working; We only worry about errors.
 
@@ -41,8 +54,6 @@ Look for messages such as `Not compatible with your version of node/npm`.
 Try [#run-spfx-doctor](running `spfx doctor`) to make sure your environment is compatible with the solution.
 
 ## Sample won't build
-
-![Symptoms: Won't build](https://img.shields.io/badge/Symptoms-Won%27t%20build-critical?style=for-the-badge&logo=nodedotjs)
 
 ### Most likely cause: Node.js incompatibility
 
@@ -163,3 +174,15 @@ If you are unable to update your environment to run the solution, consider the f
 #### Not recommended
 
 - **Upgrade the sample:** You may be tempted to upgrade the sample to the latest version of SPFx, but doing so may take some time and you may find out that the sample no longer works, or does not meet your needs. Furthermore, you may introduce new bugs that were previously not found in the original version. You should only invest the time to upgrade a sample if you can confirm that the sample works in within a compatible environment, and if you need to add new capabilities that are not supported in previous versions of SPFx, or to fix a vulnerability which can only be fixed with newer versions of SPFx, Node.js, or solution dependencies.
+
+## Diagnose `gulp build` issues
+
+To be added later
+
+## Diagnose `gulp serve` issues
+
+To be added later
+
+## Diagnose web part execution issues
+
+To be added later

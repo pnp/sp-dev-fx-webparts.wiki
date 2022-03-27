@@ -15,11 +15,12 @@ graph TD
     F -->|Yes| G[gulp serve]
     G --> I{Does it gulp serve?}
     F -->|No| H[Diagnose gulp build issues]
+    G -->|No| K[Diagnose gulp serve issues]
     I -->|Yes| J[Diagnose web part execution issues]
     click D "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#diagnose-npm-install-issues"
     click H "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#diagnose-gulp-build-issues"
     click J "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#diagnose-web-part-execution-issues"
-    click G "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#diagnose-web-part-execution-issues"
+    click K "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#diagnose-web-part-execution-issues"
 ```
 
 ## Diagnose `npm install` issues

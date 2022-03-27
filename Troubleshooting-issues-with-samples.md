@@ -25,6 +25,7 @@ graph TD
     style H fill:#f9f,stroke:#333,stroke-width:4px
     style K fill:#f9f,stroke:#333,stroke-width:4px
     style J fill:#f9f,stroke:#333,stroke-width:4px
+    style B font-family:monospace
 ```
 
 ## Diagnose `npm install` issues

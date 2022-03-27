@@ -1064,7 +1064,7 @@
                         class="label-container" style="fill:#2da44e;stroke:#1b1f2426;"></rect>
                     <g class="label" transform="translate(0,0)">
                         <g style="color:#fff;" transform="translate(-55.44375228881836,-12)">
-                            <foreignObject width="110.88750457763672" height="24">
+                            <foreignObject width="120.88750457763672" height="24">
                                 <div xmlns="http://www.w3.org/1999/xhtml"
                                     style="display: inline-block; white-space: nowrap;">Run <code style="font-family:ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace;padding: .2em .4em;margin: 0;font-size: 85%;background-color:#eff1f3;border-radius: 6px;color:#25292f">npm install</code></div>
                             </foreignObject>

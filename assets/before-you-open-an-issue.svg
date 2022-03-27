@@ -949,7 +949,7 @@
                         <g transform="translate(-91.40625,-24)">
                             <foreignObject width="182.8125" height="48">
                                 <div xmlns="http://www.w3.org/1999/xhtml"
-                                    style="display: inline-block; white-space: nowrap;">Is the issue regarding a<br>
+                                    style="display: inline-block; white-space: nowrap;">Is the issue regarding a<br/>
                                     sample in this repository?</div>
                             </foreignObject>
                         </g>

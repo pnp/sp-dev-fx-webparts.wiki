@@ -5,7 +5,7 @@ Out of respect for everyone, we ask that you take the time to follow these steps
 ```mermaid
 graph TD
     A([Before you open a new issue])
-    A --> B{Is the issue regarding a<br/> sample in this repository?} -- No --> NS[Not supported] --> C["Try SharePoint Developer Documentation #128279;"] & D["Try SharePoint StackExchange #128279;"] & E["Try Microsoft Tech Community #128279;"]
+    A --> B{Is the issue regarding a<br/> sample in this repository?} -- No --> NS[Not supported] --> C["Try SharePoint Developer Documentation #128279;"] --> D["Try SharePoint StackExchange #128279;"] --> E["Try Microsoft Tech Community #128279;"]
     B -- Yes --> H[Read sample's README.md carefully] --> M["Try troubleshooting issues first #128279;"] --> F[Look for other issues with this sample] --> G[Look for discussions about this sample]
     G --> J["Read how to create good issues #128279;"]
     J --> K[Ok, fine, create an issue from the sample's README.md]

@@ -58,7 +58,7 @@ You should see at least one line showing `npm ERR!` in the many many lines of di
 
 Look for messages such as `Not compatible with your version of node/npm`.
 
-Try [#run-spfx-doctor](running `spfx doctor`) to make sure your environment is compatible with the solution.
+Try [running `spfx doctor`](#run-spfx-doctor) to make sure your environment is compatible with the solution.
 
 ## Sample won't build
 

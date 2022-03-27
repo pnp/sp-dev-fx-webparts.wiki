@@ -5,17 +5,12 @@ This article should help you resolve the majority of issues, starting with the m
 Once you have performed the steps in this article, you can proceed with creating an issue -- but make sure to read [how to create good issues](How-to-create-good-issues) first, because the people who support these samples are all volunteers, and we certainly want to be respectful of their time, *don't we*?
 
 ```mermaid
-graph TD
-    A[Get web part sample code] 
-    A -->|Open repo/unzip folder| B(npm install)
-    B --> C{npm install errors?}
-    C -->|Yes| D[Diagnose npm install issues]
-    C -->|No| E(gulp build)
-    E --> F{Does in build?}
-    F -->|Yes| G[gulp serve]
-    G --> I{Does it gulp serve?}
-    F -->|No| H[Diagnose gulp build issues]
-    I -->|Yes| J[Diagnose web part execution issues]
+flowchart TD
+    A[Start] --> B{Is it?}
+    B -->|Yes| C[OK]
+    C --> D[Rethink]
+    D --> B
+    B ---->|No| E[End]
 ```
 
 ## Diagnose `npm install` issues

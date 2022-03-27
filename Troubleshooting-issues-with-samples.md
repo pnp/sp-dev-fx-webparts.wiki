@@ -47,6 +47,7 @@ graph TD
     click D "https://github.com/pnp/sp-dev-fx-webparts/wiki/Troubleshooting-issues-with-samples#change-directory-to-root-of-project"
     style K fill:#f9f,stroke:#333,stroke-width:4px
     style D fill:#f9f,stroke:#333,stroke-width:4px
+    style A fill:#2da44e;
 ```
 
 ### Change directory to root of project

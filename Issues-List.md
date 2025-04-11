@@ -98,3 +98,11 @@ At times we will ask the original poster (OP) of an issue for additional informa
 If the OP doesn't respond within seven (7) days, the bot will add a reminder comment and the label **no-recent-activity** label to the issue.
 
 If the OP still doesn't respond in another (7) days, the bot will automatically close the issue.
+
+### Issue does not relate to a web part sample
+
+For most issue types, we expect the issue to relate to a specific sample. Every sample has a unique name (the folder name below the `samples` folder), and we ask you to provide that name when creating an issue.
+
+If the issue does not relate to a known sample name, we automatically label the issue with **status:wrong-repo** or **status:invalid-issue** and close it.
+
+

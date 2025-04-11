@@ -6,6 +6,7 @@ On this page, learn how we use the issue list in this repo, including:
 - [What doesn't belong in the issue list](#what-doesnt-belong-in-the-issue-list)
 - [Our approach to closed issues](#our-approach-to-closed-issues)
 - [Our approach to locked issues](#our-approach-to-locked-issues)
+- [Our approach to notifying authors](#our-approach-to-notifying-authors)
 - [List automation](##list-automation)
 - [Special actions](#special-actions)
 

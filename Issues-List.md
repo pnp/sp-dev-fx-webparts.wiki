@@ -46,7 +46,7 @@ Equally important to what belongs in the issue list are those things that should
 
 - Anything not directly related to a sample that exists in our repository.
 SharePoint development topics
-- General SharePoint development issues (that's what the [SP-Dev-Docs repository](https://github.com/SharePoint/sp-dev-docs/issues?q=sort%3Aupdated-desc+is%3Aissue+is%3Aopen) is for)
+- General SharePoint development issues (*that's what the [SP-Dev-Docs repository](https://github.com/SharePoint/sp-dev-docs/issues?q=sort%3Aupdated-desc+is%3Aissue+is%3Aopen) is for*)
 - Anything that is a SharePoint product issue
 - SharePoint feature requests / suggestions (*those go on the [SharePoint Dev Platform UserVoice](https://sharepoint.uservoice.com/forums/329220-sharepoint-dev-platform)*)
 - Anything directly related to another project (*for example, [PnP PowerShell](https://github.com/sharepoint/pnp-powershell/issues) issues should be posted to that project's [issue list](https://github.com/sharepoint/pnp-powershell/issues)*)
